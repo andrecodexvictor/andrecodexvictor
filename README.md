@@ -129,14 +129,14 @@ Combino experiência em vendas, gestão de equipes e marketing digital com solu�
 - Adaptive Management Framework (Undergraduate thesis): management and automation framework for small/medium businesses, used as the base for agent toolkits.  
 - Agentic Toolkit for SMBs: modular agent and automation toolkit derived from the framework, with structured prompts, specs and Markdown docs.  
 - AI Agents & Automation Flows (n8n + LLMs): agents and workflows for sales, support and internal operations, integrating LLMs, APIs and databases.  
-- 24 Podiums – F1‑inspired game prototype (WIP): web game exploring podium dynamics and serving as a playground for agentic reasoning and simulation – [24podiums.vercel.app](https://24podiums.vercel.app).
+- 24 Podiums – F1‑inspired game prototype (WIP): web game exploring podium dynamics and serving as a playground for agentic reasoning and simulation – [24podiums]([https://24podiums.vercel.app](https://24podiums.com/)).
 
 **PT:**
 
 - Framework de Gestão Adaptativa (TCC): framework de gestão e automação para PMEs, usado como base para toolkits de agentes.  
 - Toolkit Agentic para PMEs: toolkit modular de agentes e automações derivado do framework, com prompts estruturados, especificações e docs em Markdown.  
 - Agentes de IA & Fluxos de Automação (n8n + LLMs): agentes e fluxos para vendas, atendimento e operações internas, integrando LLMs, APIs e bancos de dados.  
-- 24 Podiums – protótipo de jogo inspirado em Fórmula 1 (em desenvolvimento): jogo web que explora a dinâmica de pódios e funciona como playground para raciocínio agentic e simulação – [24podiums.vercel.app](https://24podiums.vercel.app).
+- 24 Podiums – protótipo de jogo inspirado em Fórmula 1 (em desenvolvimento): jogo web que explora a dinâmica de pódios e funciona como playground para raciocínio agentic e simulação – [24podiums](https://24podiums.com/).
 
 ---
 
