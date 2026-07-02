@@ -129,7 +129,7 @@ Combino experiência em vendas, gestão de equipes e marketing digital com solu�
 - Adaptive Management Framework (Undergraduate thesis): management and automation framework for small/medium businesses, used as the base for agent toolkits.  
 - Agentic Toolkit for SMBs: modular agent and automation toolkit derived from the framework, with structured prompts, specs and Markdown docs.  
 - AI Agents & Automation Flows (n8n + LLMs): agents and workflows for sales, support and internal operations, integrating LLMs, APIs and databases.  
-- 24 Podiums – F1‑inspired game prototype (WIP): web game exploring podium dynamics and serving as a playground for agentic reasoning and simulation – [24podiums]([https://24podiums.vercel.app](https://24podiums.com/)).
+- 24 Podiums – F1‑inspired game prototype (WIP): web game exploring podium dynamics and serving as a playground for agentic reasoning and simulation – [24podiums](https://24podiums.com/).
 
 **PT:**
 
