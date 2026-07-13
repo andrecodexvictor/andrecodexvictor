@@ -143,7 +143,7 @@ Combino experiência em vendas, gestão de equipes e marketing digital com solu�
 ## 📊 GitHub stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=andrecodexvictor&show_icons=true&theme=radical" alt="GitHub Stats" />
+  <img src="https://github-stats-extended-frontend-bice.vercel.app/api?username=andrecodexvictor&show_icons=true&theme=radical" alt="GitHub Stats" />
 </p>
 
 <p align="center">
@@ -151,7 +151,7 @@ Combino experiência em vendas, gestão de equipes e marketing digital com solu�
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=andrecodexvictor&layout=compact&theme=radical" alt="Top Languages" />
+  <img src="https://github-stats-extended-frontend-bice.vercel.app/api/top-langs/?username=andrecodexvictor&layout=compact&theme=radical" alt="Top Languages" />
 </p> 
 
 
