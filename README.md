@@ -3,7 +3,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C853&center=true&vCenter=true&width=600&lines=Andre+Victor+Andrade+Oliveira+Santos;Full+Stack+Developer+%26+Applied+AI+Specialist;Agentic+AI+%26+Automation" alt="Typing SVG" />
 </p>
 
-<h1 align="center">Hello, world! / Olá, mundo! 👋</h1>
 
 <p align="center">
   <a href="https://github.com/andrecodexvictor">
