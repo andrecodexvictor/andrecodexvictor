@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 24" width="900" height="24" role="img" aria-label="Section divider">
+  <defs>
+    <linearGradient id="rule-left" x1="12" y1="12" x2="424" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DDD8CE" stop-opacity="0" />
+      <stop offset="18%" stop-color="#DDD8CE" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#C8C1B4" stop-opacity="1" />
+    </linearGradient>
+    <linearGradient id="rule-right" x1="476" y1="12" x2="888" y2="12" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#C8C1B4" stop-opacity="1" />
+      <stop offset="82%" stop-color="#DDD8CE" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#DDD8CE" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <style>
+    .apex-core {
+      animation: breath 4.5s ease-in-out infinite;
+    }
+    @keyframes breath {
+      0%, 100% { opacity: 0.78; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .apex-core {
+        animation: none !important;
+        opacity: 0.9;
+      }
+    }
+  </style>
+
+  <!-- Left and Right Hairline Sector Rules -->
+  <line x1="12" y1="12" x2="424" y2="12" stroke="url(#rule-left)" stroke-width="1" />
+  <line x1="476" y1="12" x2="888" y2="12" stroke="url(#rule-right)" stroke-width="1" />
+
+  <!-- Subtle Sector Micro-Dots & Flanking Bronze Brackets -->
+  <circle cx="428" cy="12" r="1.5" fill="#59695A" />
+  <line x1="433" y1="12" x2="439" y2="12" stroke="#8A7663" stroke-width="1" />
+
+  <line x1="461" y1="12" x2="467" y2="12" stroke="#8A7663" stroke-width="1" />
+  <circle cx="472" cy="12" r="1.5" fill="#59695A" />
+
+  <!-- Centered Bronze & Sage Diamond Apex Mark -->
+  <path d="M 450 4.5 L 457.5 12 L 450 19.5 L 442.5 12 Z" fill="#FAF8F5" stroke="#4F6350" stroke-width="1.15" />
+  <path class="apex-core" d="M 450 8.5 L 453.5 12 L 450 15.5 L 446.5 12 Z" fill="#8A7663" />
+</svg>

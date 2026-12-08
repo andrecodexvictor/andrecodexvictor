@@ -1,0 +1,407 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 176" width="900" height="176" role="img" aria-label="Animated editorial F1 track: Sage-Carbon, Bronze-Carbon, and Ivory-Slate cars">
+  <defs>
+    <clipPath id="frameClip">
+      <rect x="0" y="0" width="900" height="176" rx="14" ry="14"/>
+    </clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#141716"/>
+      <stop offset="1" stop-color="#181B1A"/>
+    </linearGradient>
+    <radialGradient id="glowSage" cx="84%" cy="16%" r="48%">
+      <stop offset="0" stop-color="#78967B" stop-opacity="0.11"/>
+      <stop offset="1" stop-color="#78967B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBronze" cx="16%" cy="60%" r="44%">
+      <stop offset="0" stop-color="#C4A484" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#C4A484" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="asph" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#202523"/>
+      <stop offset="0.45" stop-color="#1D211F"/>
+      <stop offset="1" stop-color="#161918"/>
+    </linearGradient>
+    <linearGradient id="asphSheen" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#78967B" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#A9AEA9" stop-opacity="0.04"/>
+      <stop offset="1" stop-color="#C4A484" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .car { animation: drive 5.2s linear infinite; will-change: transform; }
+    .car-1 { transform: translateX(615px); animation-delay: -3.75s; }
+    .car-2 { transform: translateX(335px); animation-delay: -2.58s; }
+    .car-3 { transform: translateX(55px); animation-delay: -1.405s; }
+    .bob { animation: bob 0.16s linear infinite; }
+    .streak { opacity: 0; animation: flick 0.16s linear infinite; }
+    .d1 { animation-delay: -0.03s; }
+    .d2 { animation-delay: -0.09s; }
+    .d3 { animation-delay: -0.05s; }
+    .marks { animation: dash 0.28s linear infinite; }
+    .curb { animation: dash2 0.5s linear infinite; }
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    @keyframes drive {
+      from { transform: translateX(-280px); }
+      to { transform: translateX(960px); }
+    }
+    @keyframes bob {
+      0%, 100% { transform: translateY(0); }
+      30% { transform: translateY(-0.5px); }
+      60% { transform: translateY(0.35px); }
+    }
+    @keyframes flick {
+      0%, 100% { opacity: 0; }
+      50% { opacity: 0.22; }
+    }
+    @keyframes dash {
+      to { stroke-dashoffset: -70; }
+    }
+    @keyframes dash2 {
+      to { stroke-dashoffset: -64; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: 0.45; }
+      50% { opacity: 1; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .car, .bob, .streak, .marks, .curb, .pulse {
+        animation: none !important;
+      }
+      .streak { opacity: 0 !important; }
+      .car-1 { transform: translateX(615px); }
+      .car-2 { transform: translateX(335px); }
+      .car-3 { transform: translateX(55px); }
+    }
+  </style>
+
+  <g clip-path="url(#frameClip)">
+    <!-- Backdrop & Ambient Glows -->
+    <rect width="900" height="176" fill="url(#bg)"/>
+    <rect width="900" height="176" fill="url(#glowSage)"/>
+    <rect width="900" height="176" fill="url(#glowBronze)"/>
+
+    <!-- Subtle Editorial Blueprint Grid -->
+    <g stroke="#2C322F" stroke-width="0.6" opacity="0.45">
+      <line x1="24" y1="42" x2="876" y2="42"/>
+      <line x1="24" y1="42" x2="24" y2="108" opacity="0.5"/>
+      <line x1="237" y1="42" x2="237" y2="108" opacity="0.35"/>
+      <line x1="450" y1="42" x2="450" y2="108" opacity="0.35"/>
+      <line x1="663" y1="42" x2="663" y2="108" opacity="0.35"/>
+      <line x1="876" y1="42" x2="876" y2="108" opacity="0.5"/>
+    </g>
+
+    <!-- Minimalist Top Strip -->
+    <text x="24" y="28" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="1.4" fill="#A9AEA9">ENGINEERING PLAYGROUND <tspan fill="#7A807B">//</tspan> <tspan fill="#F5F3EF">24 PODIUMS</tspan></text>
+
+    <g font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1" text-anchor="middle">
+      <text x="810" y="28" fill="#78967B">S1</text>
+      <text x="824" y="28" fill="#7A807B">·</text>
+      <text x="838" y="28" fill="#C4A484">S2</text>
+      <text x="852" y="28" fill="#7A807B">·</text>
+      <text x="866" y="28" fill="#A9AEA9">S3</text>
+      <rect x="800" y="33.5" width="20" height="2" rx="1" fill="#78967B" opacity="0.9"/>
+      <rect x="828" y="33.5" width="20" height="2" rx="1" fill="#C4A484" opacity="0.9"/>
+      <rect x="856" y="33.5" width="20" height="2" rx="1" fill="#7A807B" opacity="0.85"/>
+    </g>
+
+    <!-- Architectural Grandstand & Race Control Horizon -->
+    <g>
+      <!-- Left Cantilevered Grandstand Roof -->
+      <path d="M38,84 L56,64 L344,64 L362,75 L362,84 Z" fill="#1A1F1D" stroke="#2C322F" stroke-width="0.75"/>
+      <line x1="56" y1="67" x2="344" y2="67" stroke="#59695A" stroke-width="0.6" opacity="0.45"/>
+      <g stroke="#2C322F" stroke-width="0.75">
+        <line x1="92" y1="64" x2="86" y2="84"/>
+        <line x1="156" y1="64" x2="150" y2="84"/>
+        <line x1="220" y1="64" x2="214" y2="84"/>
+        <line x1="284" y1="64" x2="278" y2="84"/>
+      </g>
+
+      <!-- Right Pit Complex & Race Control Pavilion -->
+      <path d="M492,84 L506,72 L732,72 L740,56 L846,56 L864,68 L864,84 Z" fill="#1A1F1D" stroke="#2C322F" stroke-width="0.75"/>
+      <line x1="744" y1="62" x2="846" y2="62" stroke="#8A7663" stroke-width="0.6" opacity="0.4"/>
+      <line x1="742" y1="67" x2="854" y2="67" stroke="#2C322F" stroke-width="0.6"/>
+      <g stroke="#2C322F" stroke-width="0.75">
+        <line x1="546" y1="72" x2="546" y2="84"/>
+        <line x1="606" y1="72" x2="606" y2="84"/>
+        <line x1="666" y1="72" x2="666" y2="84"/>
+      </g>
+
+      <!-- Midground Paddock Glass Bays -->
+      <rect x="0" y="84" width="900" height="18" fill="#171B19"/>
+      <line x1="0" y1="84" x2="900" y2="84" stroke="#2C322F" stroke-width="0.75"/>
+      <line x1="0" y1="93" x2="900" y2="93" stroke="#242926" stroke-width="0.6"/>
+      <g stroke="#262C29" stroke-width="0.8">
+        <line x1="48" y1="84" x2="48" y2="102"/>
+        <line x1="112" y1="84" x2="112" y2="102"/>
+        <line x1="176" y1="84" x2="176" y2="102"/>
+        <line x1="240" y1="84" x2="240" y2="102"/>
+        <line x1="304" y1="84" x2="304" y2="102"/>
+        <line x1="368" y1="84" x2="368" y2="102"/>
+        <line x1="432" y1="84" x2="432" y2="102"/>
+        <line x1="496" y1="84" x2="496" y2="102"/>
+        <line x1="560" y1="84" x2="560" y2="102"/>
+        <line x1="624" y1="84" x2="624" y2="102"/>
+        <line x1="688" y1="84" x2="688" y2="102"/>
+        <line x1="752" y1="84" x2="752" y2="102"/>
+        <line x1="816" y1="84" x2="816" y2="102"/>
+      </g>
+
+      <!-- Minimalist Start/Finish Timing Gantry Silhouette -->
+      <rect x="646" y="51" width="2" height="51" fill="#2C322F"/>
+      <rect x="698" y="51" width="2" height="51" fill="#2C322F"/>
+      <rect x="642" y="50" width="62" height="7" rx="1.5" fill="#1E2321" stroke="#3A423E" stroke-width="0.75"/>
+      <circle class="pulse" cx="655" cy="53.5" r="1.3" fill="#78967B"/>
+      <circle cx="673" cy="53.5" r="1.3" fill="#C4A484" opacity="0.85"/>
+      <circle cx="691" cy="53.5" r="1.3" fill="#A9AEA9" opacity="0.75"/>
+
+      <!-- Pit-Wall Parapet & Sector Ticks -->
+      <rect x="0" y="102" width="900" height="8" fill="#1F2422"/>
+      <line x1="0" y1="102" x2="900" y2="102" stroke="#343B37" stroke-width="0.9"/>
+      <g stroke="#59695A" stroke-width="1" opacity="0.5">
+        <line x1="120" y1="104" x2="120" y2="108"/>
+        <line x1="240" y1="104" x2="240" y2="108"/>
+        <line x1="360" y1="104" x2="360" y2="108"/>
+        <line x1="480" y1="104" x2="480" y2="108"/>
+        <line x1="600" y1="104" x2="600" y2="108"/>
+        <line x1="720" y1="104" x2="720" y2="108"/>
+        <line x1="840" y1="104" x2="840" y2="108"/>
+      </g>
+    </g>
+
+    <!-- Ivory/Stone Animated Track Curb -->
+    <rect y="110" width="900" height="4.5" fill="#3B413E"/>
+    <line class="curb" x1="0" y1="112.25" x2="900" y2="112.25" stroke="#DDD8CE" stroke-width="4.5" stroke-dasharray="32 32"/>
+
+    <!-- Track Limit Line & Sleek Dark Asphalt -->
+    <rect y="114.5" width="900" height="1.2" fill="#A9AEA9" opacity="0.38"/>
+    <rect y="115.7" width="900" height="60.3" fill="url(#asph)"/>
+    <rect y="115.7" width="900" height="60.3" fill="url(#asphSheen)"/>
+
+    <!-- Subtle Start/Finish Line Marker -->
+    <g opacity="0.14" transform="translate(672,117) skewX(-24)">
+      <rect x="0" y="0" width="3.5" height="7" fill="#F5F3EF"/>
+      <rect x="3.5" y="7" width="3.5" height="7" fill="#F5F3EF"/>
+      <rect x="0" y="14" width="3.5" height="7" fill="#F5F3EF"/>
+      <rect x="3.5" y="21" width="3.5" height="7" fill="#F5F3EF"/>
+      <rect x="0" y="28" width="3.5" height="7" fill="#F5F3EF"/>
+      <rect x="3.5" y="35" width="3.5" height="7" fill="#F5F3EF"/>
+      <rect x="0" y="42" width="3.5" height="7" fill="#F5F3EF"/>
+      <rect x="3.5" y="49" width="3.5" height="7" fill="#F5F3EF"/>
+    </g>
+
+    <!-- Subtle Stone Dashed Track Line -->
+    <line class="marks" x1="0" y1="163" x2="900" y2="163" stroke="#A9AEA9" stroke-width="2.4" stroke-dasharray="40 30" opacity="0.30"/>
+
+    <!-- CAR 1 (Lead): SAGE-CARBON -->
+    <g class="car car-1">
+      <ellipse cx="102" cy="154.2" rx="88" ry="4" fill="#000" opacity="0.42"/>
+      <g class="streak d1">
+        <rect x="-34" y="121" width="28" height="2" rx="1" fill="#9BB59E"/>
+        <rect x="-46" y="131" width="40" height="2" rx="1" fill="#9BB59E"/>
+        <rect x="-28" y="141" width="24" height="2" rx="1" fill="#9BB59E"/>
+      </g>
+      <g class="bob d1">
+        <g transform="translate(0,97) scale(1.24)">
+          <rect x="2" y="11" width="20" height="3.5" fill="#2A332D"/>
+          <rect x="0" y="9" width="24" height="2.4" fill="#78967B"/>
+          <rect x="5" y="13" width="4" height="18" fill="#181C1A"/>
+          <rect x="15" y="13" width="4" height="16" fill="#181C1A"/>
+          <rect x="3" y="28" width="18" height="3" fill="#4B5B4D"/>
+          <rect x="18" y="39" width="108" height="3.5" fill="#121513"/>
+          <rect x="22" y="38.8" width="102" height="0.9" fill="#59695A" opacity="0.8"/>
+          <path d="M18,39 C13,32 16,23 26,22 L52,21 C60,21 60,13 68,13 L73,13 C80,13.5 82,17 88,18.5 C104,21 124,27 140,31 L154,34 L153,38 L132,39 L100,39.5 L40,39.5 L18,39 Z" fill="#4E6151"/>
+          <path d="M26,22 L52,21 C60,21 60,13.5 68,13.5 L68,16 C62,16 60,23 54,24 L28,26 Z" fill="#2B342D"/>
+          <path d="M26,22 L52,21 C60,21 60,13.4 68,13.4" fill="none" stroke="#9BB59E" stroke-width="0.9" opacity="0.85"/>
+          <path d="M88,26 L120,30 L120,39 L92,39 C87,34 86,30 88,26 Z" fill="#6F8C72"/>
+          <path d="M88,27 L94,29 L94,36 L90,36 C87,33 87,30 88,27 Z" fill="#141816"/>
+          <path d="M120,28 C134,30 146,32 154,34 L153,37.5 L122,36 Z" fill="#78967B"/>
+          <rect x="134" y="40" width="22" height="2" fill="#2A332D"/>
+          <rect x="134" y="43" width="22" height="2" fill="#59695A"/>
+          <rect x="154" y="33" width="2.6" height="12" fill="#78967B"/>
+          <path d="M66,15 C72,13 82,14 90,18 L88,21 C80,18 72,17 67,18 Z" fill="#141716"/>
+          <circle cx="78" cy="16.5" r="3.8" fill="#C4A484"/>
+          <path d="M90,20 C86,9 70,9 67,19" fill="none" stroke="#111412" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="80" y1="9.6" x2="86" y2="18.5" stroke="#111412" stroke-width="1.6" stroke-linecap="round"/>
+          <rect x="30" y="33" width="48" height="2.4" fill="#9BB59E"/>
+          <rect x="30" y="36" width="38" height="1.2" fill="#C4A484"/>
+          <g stroke="#2C332E" stroke-width="1.4" stroke-linecap="round">
+            <line x1="36" y1="31" x2="48" y2="36"/>
+            <line x1="36" y1="31" x2="46" y2="27"/>
+            <line x1="122" y1="31" x2="112" y2="35"/>
+            <line x1="122" y1="31" x2="114" y2="28"/>
+          </g>
+          <circle cx="36" cy="31" r="13.5" fill="#151817"/>
+          <circle cx="36" cy="31" r="13.5" fill="none" stroke="#080A09" stroke-width="2.4"/>
+          <circle cx="36" cy="31" r="10.2" fill="none" stroke="#78967B" stroke-width="0.9" opacity="0.75"/>
+          <g class="spin">
+            <circle cx="36" cy="31" r="6" fill="#C8CCC8"/>
+            <g stroke="#7A807B" stroke-width="1.1">
+              <line x1="36" y1="25" x2="36" y2="37"/>
+              <line x1="30" y1="31" x2="42" y2="31"/>
+              <line x1="31.7" y1="26.7" x2="40.3" y2="35.3"/>
+              <line x1="40.3" y1="26.7" x2="31.7" y2="35.3"/>
+            </g>
+            <circle cx="36" cy="31" r="1.6" fill="#3B413D"/>
+            <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 36 31" to="360 36 31" dur="0.3s" repeatCount="indefinite"/>
+          </g>
+          <circle cx="122" cy="31" r="13.5" fill="#151817"/>
+          <circle cx="122" cy="31" r="13.5" fill="none" stroke="#080A09" stroke-width="2.4"/>
+          <circle cx="122" cy="31" r="10.2" fill="none" stroke="#78967B" stroke-width="0.9" opacity="0.75"/>
+          <g class="spin">
+            <circle cx="122" cy="31" r="6" fill="#C8CCC8"/>
+            <g stroke="#7A807B" stroke-width="1.1">
+              <line x1="122" y1="25" x2="122" y2="37"/>
+              <line x1="116" y1="31" x2="128" y2="31"/>
+              <line x1="117.7" y1="26.7" x2="126.3" y2="35.3"/>
+              <line x1="126.3" y1="26.7" x2="117.7" y2="35.3"/>
+            </g>
+            <circle cx="122" cy="31" r="1.6" fill="#3B413D"/>
+            <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 122 31" to="360 122 31" dur="0.3s" repeatCount="indefinite"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- CAR 2 (Middle): BRONZE-CARBON -->
+    <g class="car car-2">
+      <ellipse cx="102" cy="154.2" rx="88" ry="4" fill="#000" opacity="0.42"/>
+      <g class="streak d2">
+        <rect x="-34" y="121" width="28" height="2" rx="1" fill="#C4A484"/>
+        <rect x="-46" y="131" width="40" height="2" rx="1" fill="#C4A484"/>
+        <rect x="-28" y="141" width="24" height="2" rx="1" fill="#C4A484"/>
+      </g>
+      <g class="bob d2">
+        <g transform="translate(0,97) scale(1.24)">
+          <rect x="2" y="11" width="20" height="3.5" fill="#2E2722"/>
+          <rect x="0" y="9" width="24" height="2.4" fill="#C4A484"/>
+          <rect x="5" y="13" width="4" height="18" fill="#1C1917"/>
+          <rect x="15" y="13" width="4" height="16" fill="#1C1917"/>
+          <rect x="3" y="28" width="18" height="3" fill="#6E5D4E"/>
+          <rect x="18" y="39" width="108" height="3.5" fill="#151311"/>
+          <rect x="22" y="38.8" width="102" height="0.9" fill="#8A7663" opacity="0.8"/>
+          <path d="M18,39 C13,32 16,23 26,22 L52,21 C60,21 60,13 68,13 L73,13 C80,13.5 82,17 88,18.5 C104,21 124,27 140,31 L154,34 L153,38 L132,39 L100,39.5 L40,39.5 L18,39 Z" fill="#7D6957"/>
+          <path d="M26,22 L52,21 C60,21 60,13.5 68,13.5 L68,16 C62,16 60,23 54,24 L28,26 Z" fill="#322B25"/>
+          <path d="M26,22 L52,21 C60,21 60,13.4 68,13.4" fill="none" stroke="#DEC2A4" stroke-width="0.9" opacity="0.85"/>
+          <path d="M88,26 L120,30 L120,39 L92,39 C87,34 86,30 88,26 Z" fill="#B59576"/>
+          <path d="M88,27 L94,29 L94,36 L90,36 C87,33 87,30 88,27 Z" fill="#161412"/>
+          <path d="M120,28 C134,30 146,32 154,34 L153,37.5 L122,36 Z" fill="#C4A484"/>
+          <rect x="134" y="40" width="22" height="2" fill="#2E2722"/>
+          <rect x="134" y="43" width="22" height="2" fill="#8A7663"/>
+          <rect x="154" y="33" width="2.6" height="12" fill="#C4A484"/>
+          <path d="M66,15 C72,13 82,14 90,18 L88,21 C80,18 72,17 67,18 Z" fill="#161412"/>
+          <circle cx="78" cy="16.5" r="3.8" fill="#78967B"/>
+          <path d="M90,20 C86,9 70,9 67,19" fill="none" stroke="#131110" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="80" y1="9.6" x2="86" y2="18.5" stroke="#131110" stroke-width="1.6" stroke-linecap="round"/>
+          <rect x="30" y="33" width="48" height="2.4" fill="#F0ECE3"/>
+          <rect x="30" y="36" width="38" height="1.2" fill="#78967B"/>
+          <g stroke="#342E29" stroke-width="1.4" stroke-linecap="round">
+            <line x1="36" y1="31" x2="48" y2="36"/>
+            <line x1="36" y1="31" x2="46" y2="27"/>
+            <line x1="122" y1="31" x2="112" y2="35"/>
+            <line x1="122" y1="31" x2="114" y2="28"/>
+          </g>
+          <circle cx="36" cy="31" r="13.5" fill="#151716"/>
+          <circle cx="36" cy="31" r="13.5" fill="none" stroke="#080909" stroke-width="2.4"/>
+          <circle cx="36" cy="31" r="10.2" fill="none" stroke="#C4A484" stroke-width="0.9" opacity="0.75"/>
+          <g class="spin">
+            <circle cx="36" cy="31" r="6" fill="#CFCAC2"/>
+            <g stroke="#7E7870" stroke-width="1.1">
+              <line x1="36" y1="25" x2="36" y2="37"/>
+              <line x1="30" y1="31" x2="42" y2="31"/>
+              <line x1="31.7" y1="26.7" x2="40.3" y2="35.3"/>
+              <line x1="40.3" y1="26.7" x2="31.7" y2="35.3"/>
+            </g>
+            <circle cx="36" cy="31" r="1.6" fill="#3E3934"/>
+            <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 36 31" to="360 36 31" dur="0.3s" repeatCount="indefinite"/>
+          </g>
+          <circle cx="122" cy="31" r="13.5" fill="#151716"/>
+          <circle cx="122" cy="31" r="13.5" fill="none" stroke="#080909" stroke-width="2.4"/>
+          <circle cx="122" cy="31" r="10.2" fill="none" stroke="#C4A484" stroke-width="0.9" opacity="0.75"/>
+          <g class="spin">
+            <circle cx="122" cy="31" r="6" fill="#CFCAC2"/>
+            <g stroke="#7E7870" stroke-width="1.1">
+              <line x1="122" y1="25" x2="122" y2="37"/>
+              <line x1="116" y1="31" x2="128" y2="31"/>
+              <line x1="117.7" y1="26.7" x2="126.3" y2="35.3"/>
+              <line x1="126.3" y1="26.7" x2="117.7" y2="35.3"/>
+            </g>
+            <circle cx="122" cy="31" r="1.6" fill="#3E3934"/>
+            <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 122 31" to="360 122 31" dur="0.3s" repeatCount="indefinite"/>
+          </g>
+        </g>
+      </g>
+    </g>
+
+    <!-- CAR 3 (Trailing): IVORY-SLATE -->
+    <g class="car car-3">
+      <ellipse cx="102" cy="154.2" rx="88" ry="4" fill="#000" opacity="0.42"/>
+      <g class="streak d3">
+        <rect x="-34" y="121" width="28" height="2" rx="1" fill="#E6E2D8"/>
+        <rect x="-46" y="131" width="40" height="2" rx="1" fill="#E6E2D8"/>
+        <rect x="-28" y="141" width="24" height="2" rx="1" fill="#E6E2D8"/>
+      </g>
+      <g class="bob d3">
+        <g transform="translate(0,97) scale(1.24)">
+          <rect x="2" y="11" width="20" height="3.5" fill="#3A403C"/>
+          <rect x="0" y="9" width="24" height="2.4" fill="#F5F3EF"/>
+          <rect x="5" y="13" width="4" height="18" fill="#2A2E2B"/>
+          <rect x="15" y="13" width="4" height="16" fill="#2A2E2B"/>
+          <rect x="3" y="28" width="18" height="3" fill="#4E5550"/>
+          <rect x="18" y="39" width="108" height="3.5" fill="#181B1A"/>
+          <rect x="22" y="38.8" width="102" height="0.9" fill="#A9AEA9" opacity="0.65"/>
+          <path d="M18,39 C13,32 16,23 26,22 L52,21 C60,21 60,13 68,13 L73,13 C80,13.5 82,17 88,18.5 C104,21 124,27 140,31 L154,34 L153,38 L132,39 L100,39.5 L40,39.5 L18,39 Z" fill="#DDD8CE"/>
+          <path d="M26,22 L52,21 C60,21 60,13.5 68,13.5 L68,16 C62,16 60,23 54,24 L28,26 Z" fill="#464D48"/>
+          <path d="M26,22 L52,21 C60,21 60,13.4 68,13.4" fill="none" stroke="#F5F3EF" stroke-width="0.9" opacity="0.9"/>
+          <path d="M88,26 L120,30 L120,39 L92,39 C87,34 86,30 88,26 Z" fill="#F2EFE8"/>
+          <path d="M88,27 L94,29 L94,36 L90,36 C87,33 87,30 88,27 Z" fill="#222523"/>
+          <path d="M120,28 C134,30 146,32 154,34 L153,37.5 L122,36 Z" fill="#F5F3EF"/>
+          <rect x="134" y="40" width="22" height="2" fill="#3A403C"/>
+          <rect x="134" y="43" width="22" height="2" fill="#7A807B"/>
+          <rect x="154" y="33" width="2.6" height="12" fill="#ECE8E0"/>
+          <path d="M66,15 C72,13 82,14 90,18 L88,21 C80,18 72,17 67,18 Z" fill="#222523"/>
+          <circle cx="78" cy="16.5" r="3.8" fill="#A9AEA9"/>
+          <path d="M90,20 C86,9 70,9 67,19" fill="none" stroke="#1C1F1D" stroke-width="2.2" stroke-linecap="round"/>
+          <line x1="80" y1="9.6" x2="86" y2="18.5" stroke="#1C1F1D" stroke-width="1.6" stroke-linecap="round"/>
+          <rect x="30" y="33" width="48" height="2.4" fill="#59695A"/>
+          <rect x="30" y="36" width="38" height="1.2" fill="#8A7663"/>
+          <g stroke="#3A403C" stroke-width="1.4" stroke-linecap="round">
+            <line x1="36" y1="31" x2="48" y2="36"/>
+            <line x1="36" y1="31" x2="46" y2="27"/>
+            <line x1="122" y1="31" x2="112" y2="35"/>
+            <line x1="122" y1="31" x2="114" y2="28"/>
+          </g>
+          <circle cx="36" cy="31" r="13.5" fill="#151817"/>
+          <circle cx="36" cy="31" r="13.5" fill="none" stroke="#080A09" stroke-width="2.4"/>
+          <circle cx="36" cy="31" r="10.2" fill="none" stroke="#EAE6DC" stroke-width="0.9" opacity="0.8"/>
+          <g class="spin">
+            <circle cx="36" cy="31" r="6" fill="#DDD9D0"/>
+            <g stroke="#7A807B" stroke-width="1.1">
+              <line x1="36" y1="25" x2="36" y2="37"/>
+              <line x1="30" y1="31" x2="42" y2="31"/>
+              <line x1="31.7" y1="26.7" x2="40.3" y2="35.3"/>
+              <line x1="40.3" y1="26.7" x2="31.7" y2="35.3"/>
+            </g>
+            <circle cx="36" cy="31" r="1.6" fill="#3A403C"/>
+            <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 36 31" to="360 36 31" dur="0.3s" repeatCount="indefinite"/>
+          </g>
+          <circle cx="122" cy="31" r="13.5" fill="#151817"/>
+          <circle cx="122" cy="31" r="13.5" fill="none" stroke="#080A09" stroke-width="2.4"/>
+          <circle cx="122" cy="31" r="10.2" fill="none" stroke="#EAE6DC" stroke-width="0.9" opacity="0.8"/>
+          <g class="spin">
+            <circle cx="122" cy="31" r="6" fill="#DDD9D0"/>
+            <g stroke="#7A807B" stroke-width="1.1">
+              <line x1="122" y1="25" x2="122" y2="37"/>
+              <line x1="116" y1="31" x2="128" y2="31"/>
+              <line x1="117.7" y1="26.7" x2="126.3" y2="35.3"/>
+              <line x1="126.3" y1="26.7" x2="117.7" y2="35.3"/>
+            </g>
+            <circle cx="122" cy="31" r="1.6" fill="#3A403C"/>
+            <animateTransform attributeName="transform" attributeType="XML" type="rotate" from="0 122 31" to="360 122 31" dur="0.3s" repeatCount="indefinite"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
+
+  <!-- Crisp Outer Rounded Border -->
+  <rect x="0.5" y="0.5" width="899" height="175" rx="13.5" ry="13.5" fill="none" stroke="#2C322F" stroke-width="1"/>
+</svg>
