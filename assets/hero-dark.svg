@@ -11,54 +11,61 @@
       <rect x="548" y="26" width="312" height="228" rx="12" />
     </clipPath>
 
-    <!-- Card background gradient (#141716 to #181B1A) -->
+    <!-- Midnight Carbon card background gradient (#0B1017 to #0F1622) -->
     <linearGradient id="bg-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#141716" />
-      <stop offset="55%" stop-color="#161918" />
-      <stop offset="100%" stop-color="#181B1A" />
+      <stop offset="0%" stop-color="#0B1017" />
+      <stop offset="55%" stop-color="#0D131C" />
+      <stop offset="100%" stop-color="#0F1622" />
     </linearGradient>
 
-    <!-- Ambient radial glows (Sage top-right, Warm Bronze bottom-right, soft Sage top-left) -->
-    <radialGradient id="glow-sage-tr" cx="78%" cy="38%" r="42%">
-      <stop offset="0%" stop-color="#78967B" stop-opacity="0.12" />
-      <stop offset="55%" stop-color="#59695A" stop-opacity="0.04" />
-      <stop offset="100%" stop-color="#181B1A" stop-opacity="0" />
+    <!-- Ambient radial glows (Electric Cyan top-right, Cobalt bottom-right, soft Cyan top-left) -->
+    <radialGradient id="glow-cyan-tr" cx="78%" cy="34%" r="44%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.14" />
+      <stop offset="55%" stop-color="#2563EB" stop-opacity="0.05" />
+      <stop offset="100%" stop-color="#0F1622" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glow-bronze-br" cx="84%" cy="82%" r="36%">
-      <stop offset="0%" stop-color="#C4A484" stop-opacity="0.09" />
-      <stop offset="60%" stop-color="#8A7663" stop-opacity="0.03" />
-      <stop offset="100%" stop-color="#181B1A" stop-opacity="0" />
+    <radialGradient id="glow-cobalt-br" cx="84%" cy="84%" r="38%">
+      <stop offset="0%" stop-color="#2563EB" stop-opacity="0.14" />
+      <stop offset="60%" stop-color="#1D4ED8" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#0F1622" stop-opacity="0" />
     </radialGradient>
-    <radialGradient id="glow-sage-tl" cx="14%" cy="16%" r="32%">
-      <stop offset="0%" stop-color="#78967B" stop-opacity="0.06" />
-      <stop offset="100%" stop-color="#141716" stop-opacity="0" />
+    <radialGradient id="glow-cyan-tl" cx="14%" cy="16%" r="34%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.07" />
+      <stop offset="100%" stop-color="#0B1017" stop-opacity="0" />
     </radialGradient>
 
-    <!-- Subtle schematic plate gradient -->
+    <!-- Schematic plate surface gradient -->
     <linearGradient id="plate-grad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#1E2220" stop-opacity="0.88" />
-      <stop offset="100%" stop-color="#1A1E1C" stop-opacity="0.92" />
+      <stop offset="0%" stop-color="#131B28" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#101723" stop-opacity="0.96" />
     </linearGradient>
 
-    <!-- Dual-tone Sage to Bronze circuit line gradient -->
+    <!-- Electric Cyan to Cobalt circuit line gradient -->
     <linearGradient id="track-grad" x1="580" y1="70" x2="825" y2="215" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#78967B" />
-      <stop offset="48%" stop-color="#C4A484" />
-      <stop offset="100%" stop-color="#78967B" />
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#38BDF8" />
     </linearGradient>
 
-    <!-- Gliding pulse tail gradient -->
-    <linearGradient id="pulse-grad" x1="580" y1="70" x2="825" y2="215" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#A6C4A9" />
-      <stop offset="50%" stop-color="#E2C7AA" />
-      <stop offset="100%" stop-color="#A6C4A9" />
+    <!-- Primary gliding telemetry tail gradient -->
+    <linearGradient id="pulse-grad-1" x1="580" y1="70" x2="825" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7DD3FC" />
+      <stop offset="50%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#7DD3FC" />
     </linearGradient>
 
-    <!-- Hairline rule fade (explicit userSpaceOnUse for zero-height horizontal line) -->
+    <!-- Secondary gliding telemetry tail gradient -->
+    <linearGradient id="pulse-grad-2" x1="580" y1="70" x2="825" y2="215" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#60A5FA" />
+      <stop offset="50%" stop-color="#3B82F6" />
+      <stop offset="100%" stop-color="#60A5FA" />
+    </linearGradient>
+
+    <!-- Hairline rule fade (explicit userSpaceOnUse for horizontal line) -->
     <linearGradient id="rule-grad" x1="44" y1="238" x2="520" y2="238" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#3A423E" stop-opacity="0.95" />
-      <stop offset="78%" stop-color="#2C322F" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#2C322F" stop-opacity="0.2" />
+      <stop offset="0%" stop-color="#2E3F5B" stop-opacity="0.95" />
+      <stop offset="78%" stop-color="#243044" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#243044" stop-opacity="0.2" />
     </linearGradient>
   </defs>
 
@@ -71,42 +78,71 @@
     .apex-ring-1 {
       transform-box: fill-box;
       transform-origin: center;
-      animation: pulse-apex 3.6s ease-out infinite;
+      animation: pulse-apex 3.5s ease-out infinite;
     }
     .apex-ring-2 {
       transform-box: fill-box;
       transform-origin: center;
-      animation: pulse-apex 3.6s ease-out -1.2s infinite;
+      animation: pulse-apex 3.5s ease-out -1.15s infinite;
     }
     .apex-ring-3 {
       transform-box: fill-box;
       transform-origin: center;
-      animation: pulse-apex 3.6s ease-out -2.4s infinite;
+      animation: pulse-apex 3.5s ease-out -2.3s infinite;
     }
-    .race-tail {
-      stroke-dasharray: 95 905;
+    .race-tail-1 {
+      stroke-dasharray: 90 910;
       stroke-dashoffset: 1000;
-      animation: lap-glide 7s linear infinite;
+      animation: lap-glide 6.4s linear infinite;
     }
-    .race-head {
+    .race-head-1 {
       stroke-dasharray: 5 995;
       stroke-dashoffset: 1000;
-      animation: lap-glide 7s linear infinite;
+      animation: lap-glide 6.4s linear infinite;
+    }
+    .race-tail-2 {
+      stroke-dasharray: 72 928;
+      stroke-dashoffset: 1000;
+      animation: lap-glide 6.4s linear -3.2s infinite;
+    }
+    .race-head-2 {
+      stroke-dasharray: 4 996;
+      stroke-dashoffset: 1000;
+      animation: lap-glide 6.4s linear -3.2s infinite;
+    }
+    .sig-bar-1 {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: sig-pulse 2.2s ease-in-out infinite;
+    }
+    .sig-bar-2 {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: sig-pulse 2.2s ease-in-out -0.7s infinite;
+    }
+    .sig-bar-3 {
+      transform-box: fill-box;
+      transform-origin: left center;
+      animation: sig-pulse 2.2s ease-in-out -1.4s infinite;
     }
 
     @keyframes pulse-dot {
-      0% { transform: scale(1); opacity: 0.75; }
+      0% { transform: scale(1); opacity: 0.8; }
       70% { transform: scale(2.35); opacity: 0; }
       100% { transform: scale(2.35); opacity: 0; }
     }
     @keyframes pulse-apex {
-      0% { transform: scale(1); opacity: 0.65; }
-      65% { transform: scale(1.95); opacity: 0; }
-      100% { transform: scale(1.95); opacity: 0; }
+      0% { transform: scale(1); opacity: 0.7; }
+      65% { transform: scale(2); opacity: 0; }
+      100% { transform: scale(2); opacity: 0; }
     }
     @keyframes lap-glide {
       0% { stroke-dashoffset: 1000; }
       100% { stroke-dashoffset: 0; }
+    }
+    @keyframes sig-pulse {
+      0%, 100% { transform: scaleX(0.65); opacity: 0.45; }
+      50% { transform: scaleX(1); opacity: 0.95; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -114,8 +150,13 @@
       .apex-ring-1,
       .apex-ring-2,
       .apex-ring-3,
-      .race-tail,
-      .race-head {
+      .race-tail-1,
+      .race-head-1,
+      .race-tail-2,
+      .race-head-2,
+      .sig-bar-1,
+      .sig-bar-2,
+      .sig-bar-3 {
         animation: none !important;
       }
       .eyebrow-ring,
@@ -124,13 +165,20 @@
       .apex-ring-3 {
         opacity: 0.35;
       }
-      .race-tail {
+      .race-tail-1 {
         stroke-dasharray: none;
         stroke-dashoffset: 0;
-        opacity: 0.25;
+        opacity: 0.3;
       }
-      .race-head {
+      .race-tail-2,
+      .race-head-1,
+      .race-head-2 {
         opacity: 0;
+      }
+      .sig-bar-1,
+      .sig-bar-2,
+      .sig-bar-3 {
+        opacity: 0.75;
       }
     }
   </style>
@@ -140,64 +188,64 @@
 
   <!-- Ambient Clipped Glows -->
   <g clip-path="url(#card-clip)">
-    <rect x="0" y="0" width="900" height="280" fill="url(#glow-sage-tl)" />
-    <rect x="0" y="0" width="900" height="280" fill="url(#glow-sage-tr)" />
-    <rect x="0" y="0" width="900" height="280" fill="url(#glow-bronze-br)" />
+    <rect x="0" y="0" width="900" height="280" fill="url(#glow-cyan-tl)" />
+    <rect x="0" y="0" width="900" height="280" fill="url(#glow-cyan-tr)" />
+    <rect x="0" y="0" width="900" height="280" fill="url(#glow-cobalt-br)" />
   </g>
 
   <!-- Outer Card Hairline Border -->
-  <rect x="0.5" y="0.5" width="899" height="279" rx="15.5" fill="none" stroke="#2C322F" stroke-width="1" />
+  <rect x="0.5" y="0.5" width="899" height="279" rx="15.5" fill="none" stroke="#243044" stroke-width="1" />
 
   <!-- ================= LEFT COLUMN (x: 44..520) ================= -->
   <g id="left-column">
-    <!-- Eyebrow (y: 44): pulsing sage status dot + tracked monospace -->
-    <circle class="eyebrow-ring" cx="49" cy="40" r="3.5" fill="none" stroke="#78967B" stroke-width="1.2" />
-    <circle cx="49" cy="40" r="3" fill="#78967B" />
+    <!-- Eyebrow (y: 44): pulsing Electric Cyan status dot + tracked monospace -->
+    <circle class="eyebrow-ring" cx="49" cy="40" r="3.5" fill="none" stroke="#38BDF8" stroke-width="1.2" />
+    <circle cx="49" cy="40" r="3" fill="#38BDF8" />
     <text x="61" y="44"
           font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'Fira Code', Menlo, Consolas, monospace"
-          font-size="11" font-weight="500" letter-spacing="1.2" fill="#A9AEA9">
-      <tspan fill="#78967B" font-weight="600">ANDRECODEXVICTOR</tspan><tspan fill="#7A807B"> · </tspan><tspan fill="#A9AEA9">APPLIED AI &amp; FULL-STACK</tspan>
+          font-size="11" font-weight="500" letter-spacing="1.2" fill="#94A3B8">
+      <tspan fill="#38BDF8" font-weight="600">ANDRECODEXVICTOR</tspan><tspan fill="#64748B"> · </tspan><tspan fill="#94A3B8">APPLIED AI &amp; FULL-STACK</tspan>
     </text>
 
     <!-- Display Name (y: 106) -->
     <text x="44" y="106"
           font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-          font-size="42" font-weight="700" letter-spacing="-1.1" fill="#F5F3EF">André Victor</text>
+          font-size="42" font-weight="700" letter-spacing="-1.1" fill="#F8FAFC">André Victor</text>
 
     <!-- Editorial Tagline (y: 142) -->
     <text x="44" y="142"
           font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-          font-size="17" font-weight="400" letter-spacing="-0.2" fill="#D5D3CD">Building AI systems that work <tspan font-family="Georgia, 'Times New Roman', Cambria, serif" font-style="italic" fill="#C4A484">beyond the demo.</tspan></text>
+          font-size="17" font-weight="400" letter-spacing="-0.2" fill="#CBD5E1">Building AI systems that work <tspan font-family="Georgia, 'Times New Roman', Cambria, serif" font-style="italic" fill="#38BDF8">beyond the demo.</tspan></text>
 
     <!-- Subtitle (y: 172) -->
     <text x="44" y="172"
           font-family="'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
-          font-size="12.5" font-weight="400" letter-spacing="-0.1" fill="#A9AEA9">Agentic AI &amp; MCP · Full-Stack TypeScript &amp; Python · IT Governance (GEAR)</text>
+          font-size="12.5" font-weight="400" letter-spacing="-0.1" fill="#94A3B8">Agentic AI &amp; MCP · Full-Stack TypeScript &amp; Python · IT Governance (GEAR)</text>
 
     <!-- 3 Minimalist Bordered Mono Pills (y: 196) -->
     <g id="pills">
       <!-- Pill 1: x=44..188 (w=144, center=116) -->
-      <rect x="44" y="196" width="144" height="26" rx="6" fill="#1E2220" stroke="#3A423E" stroke-width="1" />
+      <rect x="44" y="196" width="144" height="26" rx="6" fill="#131B28" stroke="#2E3F5B" stroke-width="1" />
       <text x="116" y="212.5" text-anchor="middle"
             font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'Fira Code', Menlo, Consolas, monospace"
-            font-size="9.5" font-weight="500" letter-spacing="0.4" fill="#E6E3DC">
-        <tspan fill="#78967B" font-weight="600">01</tspan><tspan fill="#7A807B"> · </tspan>AGENTIC &amp; MCP
+            font-size="9.5" font-weight="500" letter-spacing="0.4" fill="#F8FAFC">
+        <tspan fill="#38BDF8" font-weight="600">01</tspan><tspan fill="#64748B"> · </tspan>AGENTIC &amp; MCP
       </text>
 
       <!-- Pill 2: x=196..352 (w=156, center=274) -->
-      <rect x="196" y="196" width="156" height="26" rx="6" fill="#1E2220" stroke="#3A423E" stroke-width="1" />
+      <rect x="196" y="196" width="156" height="26" rx="6" fill="#131B28" stroke="#2E3F5B" stroke-width="1" />
       <text x="274" y="212.5" text-anchor="middle"
             font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'Fira Code', Menlo, Consolas, monospace"
-            font-size="9.5" font-weight="500" letter-spacing="0.4" fill="#E6E3DC">
-        <tspan fill="#C4A484" font-weight="600">02</tspan><tspan fill="#7A807B"> · </tspan>CLOUD RAG · OCI
+            font-size="9.5" font-weight="500" letter-spacing="0.4" fill="#F8FAFC">
+        <tspan fill="#60A5FA" font-weight="600">02</tspan><tspan fill="#64748B"> · </tspan>CLOUD RAG · OCI
       </text>
 
       <!-- Pill 3: x=360..510 (w=150, center=435) -->
-      <rect x="360" y="196" width="150" height="26" rx="6" fill="#1E2220" stroke="#3A423E" stroke-width="1" />
+      <rect x="360" y="196" width="150" height="26" rx="6" fill="#131B28" stroke="#2E3F5B" stroke-width="1" />
       <text x="435" y="212.5" text-anchor="middle"
             font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'Fira Code', Menlo, Consolas, monospace"
-            font-size="9.5" font-weight="500" letter-spacing="0.4" fill="#E6E3DC">
-        <tspan fill="#78967B" font-weight="600">03</tspan><tspan fill="#7A807B"> · </tspan>GEAR FRAMEWORK
+            font-size="9.5" font-weight="500" letter-spacing="0.4" fill="#F8FAFC">
+        <tspan fill="#38BDF8" font-weight="600">03</tspan><tspan fill="#64748B"> · </tspan>GEAR FRAMEWORK
       </text>
     </g>
 
@@ -207,7 +255,7 @@
     <!-- Footer Mono Strip (y: 258) -->
     <text x="44" y="258"
           font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'Fira Code', Menlo, Consolas, monospace"
-          font-size="10" font-weight="500" letter-spacing="0.7" fill="#7A807B">IFBA · BAHIA, BR<tspan dx="11" fill="#8A7663">/</tspan><tspan dx="11" fill="#A9AEA9">VITTALWEB</tspan><tspan dx="11" fill="#8A7663">/</tspan><tspan dx="11" fill="#7A807B">OCI AI FOUNDATIONS &apos;26</tspan></text>
+          font-size="10" font-weight="500" letter-spacing="0.7" fill="#64748B">IFBA · BAHIA, BR<tspan dx="11" fill="#38BDF8">/</tspan><tspan dx="11" fill="#94A3B8">VITTALWEB</tspan><tspan dx="11" fill="#38BDF8">/</tspan><tspan dx="11" fill="#64748B">OCI AI FOUNDATIONS &apos;26</tspan></text>
   </g>
 
   <!-- ================= RIGHT COLUMN (x: 548..860) ================= -->
@@ -218,7 +266,7 @@
     <!-- Clipped Blueprint Grid & Construction Lines -->
     <g clip-path="url(#plate-clip)">
       <!-- Subtle orthogonal engineering blueprint grid (26px pitch) -->
-      <g stroke="#2C322F" stroke-width="0.75" opacity="0.55">
+      <g stroke="#243044" stroke-width="0.75" opacity="0.55">
         <line x1="574" y1="26" x2="574" y2="254" />
         <line x1="600" y1="26" x2="600" y2="254" />
         <line x1="626" y1="26" x2="626" y2="254" />
@@ -242,7 +290,7 @@
       </g>
 
       <!-- Architectural CAD construction lines through apexes -->
-      <g stroke="#3A423E" stroke-width="0.75" stroke-dasharray="3 4" opacity="0.65">
+      <g stroke="#2E3F5B" stroke-width="0.75" stroke-dasharray="3 4" opacity="0.7">
         <line x1="626" y1="36" x2="626" y2="244" />
         <line x1="560" y1="142" x2="848" y2="142" />
         <line x1="626" y1="86" x2="800" y2="120" />
@@ -251,80 +299,94 @@
       </g>
 
       <!-- Subtle geometric apex reference circle inside track -->
-      <circle cx="704" cy="142" r="46" fill="none" stroke="#3A423E" stroke-width="0.75" stroke-dasharray="2 5" opacity="0.5" />
-      <circle cx="704" cy="142" r="2" fill="#59695A" opacity="0.65" />
+      <circle cx="704" cy="142" r="46" fill="none" stroke="#2E3F5B" stroke-width="0.75" stroke-dasharray="2 5" opacity="0.6" />
+      <circle cx="704" cy="142" r="2" fill="#38BDF8" opacity="0.75" />
 
       <!-- Minimalist corner registration hairlines -->
-      <g stroke="#59695A" stroke-width="1" fill="none" opacity="0.7">
+      <g stroke="#38BDF8" stroke-width="1" fill="none" opacity="0.6">
         <path d="M 558 44 L 558 36 L 566 36" />
         <path d="M 842 244 L 850 244 L 850 236" />
+      </g>
+
+      <!-- Subtle 3-bar animated telemetry signal indicator (bottom-left of plate, clear of nodes) -->
+      <g id="micro-telemetry">
+        <rect class="sig-bar-1" x="560" y="229" width="28" height="2" rx="1" fill="#38BDF8" />
+        <rect class="sig-bar-2" x="560" y="234" width="20" height="2" rx="1" fill="#60A5FA" />
+        <rect class="sig-bar-3" x="560" y="239" width="34" height="2" rx="1" fill="#38BDF8" />
       </g>
     </g>
 
     <!-- Plate Hairline Border -->
-    <rect x="548" y="26" width="312" height="228" rx="12" fill="none" stroke="#2C322F" stroke-width="1" />
+    <rect x="548" y="26" width="312" height="228" rx="12" fill="none" stroke="#243044" stroke-width="1" />
 
     <!-- F1 Circuit Racing Line (C1 Smooth Closed Cubic Bezier Loop) -->
     <!-- Subtle outer track bed -->
     <path d="M 626 86 C 654 74, 680 63, 700 78 C 718 92, 712 118, 734 114 C 756 110, 780 96, 800 120 C 820 144, 824 166, 796 184 C 764 206, 710 213, 668 206 C 628 199, 584 184, 584 152 C 584 118, 602 97, 626 86 Z"
-          fill="none" stroke="#141716" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" opacity="0.7" />
-    <!-- Subtle kerb hairline -->
+          fill="none" stroke="#0B1017" stroke-width="10" stroke-linejoin="round" stroke-linecap="round" opacity="0.75" />
+    <!-- Subtle cyan/cobalt glow kerb -->
     <path d="M 626 86 C 654 74, 680 63, 700 78 C 718 92, 712 118, 734 114 C 756 110, 780 96, 800 120 C 820 144, 824 166, 796 184 C 764 206, 710 213, 668 206 C 628 199, 584 184, 584 152 C 584 118, 602 97, 626 86 Z"
-          fill="none" stroke="#59695A" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.22" />
-    <!-- Primary Sage & Bronze racing line -->
+          fill="none" stroke="#2563EB" stroke-width="5.5" stroke-linejoin="round" stroke-linecap="round" opacity="0.26" />
+    <!-- Primary Electric Cyan & Cobalt racing line -->
     <path d="M 626 86 C 654 74, 680 63, 700 78 C 718 92, 712 118, 734 114 C 756 110, 780 96, 800 120 C 820 144, 824 166, 796 184 C 764 206, 710 213, 668 206 C 628 199, 584 184, 584 152 C 584 118, 602 97, 626 86 Z"
           fill="none" stroke="url(#track-grad)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
 
-    <!-- Animated Light Pulse Gliding Along Racing Line -->
-    <path class="race-tail" pathLength="1000"
+    <!-- Dual Animated Telemetry Pulses Gliding Along Racing Line -->
+    <path class="race-tail-1" pathLength="1000"
           d="M 626 86 C 654 74, 680 63, 700 78 C 718 92, 712 118, 734 114 C 756 110, 780 96, 800 120 C 820 144, 824 166, 796 184 C 764 206, 710 213, 668 206 C 628 199, 584 184, 584 152 C 584 118, 602 97, 626 86 Z"
-          fill="none" stroke="url(#pulse-grad)" stroke-width="3" stroke-linecap="round" opacity="0.88" />
-    <path class="race-head" pathLength="1000"
+          fill="none" stroke="url(#pulse-grad-1)" stroke-width="3.2" stroke-linecap="round" opacity="0.92" />
+    <path class="race-head-1" pathLength="1000"
           d="M 626 86 C 654 74, 680 63, 700 78 C 718 92, 712 118, 734 114 C 756 110, 780 96, 800 120 C 820 144, 824 166, 796 184 C 764 206, 710 213, 668 206 C 628 199, 584 184, 584 152 C 584 118, 602 97, 626 86 Z"
-          fill="none" stroke="#F5F3EF" stroke-width="4.2" stroke-linecap="round" />
+          fill="none" stroke="#F8FAFC" stroke-width="4.5" stroke-linecap="round" />
+
+    <path class="race-tail-2" pathLength="1000"
+          d="M 626 86 C 654 74, 680 63, 700 78 C 718 92, 712 118, 734 114 C 756 110, 780 96, 800 120 C 820 144, 824 166, 796 184 C 764 206, 710 213, 668 206 C 628 199, 584 184, 584 152 C 584 118, 602 97, 626 86 Z"
+          fill="none" stroke="url(#pulse-grad-2)" stroke-width="2.6" stroke-linecap="round" opacity="0.82" />
+    <path class="race-head-2" pathLength="1000"
+          d="M 626 86 C 654 74, 680 63, 700 78 C 718 92, 712 118, 734 114 C 756 110, 780 96, 800 120 C 820 144, 824 166, 796 184 C 764 206, 710 213, 668 206 C 628 199, 584 184, 584 152 C 584 118, 602 97, 626 86 Z"
+          fill="none" stroke="#7DD3FC" stroke-width="3.8" stroke-linecap="round" />
 
     <!-- Start/Finish perpendicular gate tick -->
-    <line x1="654" y1="68" x2="660" y2="80" stroke="#C4A484" stroke-width="1.25" opacity="0.8" />
+    <line x1="654" y1="68" x2="660" y2="80" stroke="#7DD3FC" stroke-width="1.25" opacity="0.85" />
 
     <!-- Apex Node 1: S1 · SPEC (626, 86) -->
     <g id="node-s1">
-      <line x1="626" y1="78" x2="626" y2="63" stroke="#59695A" stroke-width="1" />
-      <circle class="apex-ring-1" cx="626" cy="86" r="7" fill="none" stroke="#78967B" stroke-width="1.1" />
-      <circle cx="626" cy="86" r="6.5" fill="#1E2220" stroke="#78967B" stroke-width="1.4" />
-      <circle cx="626" cy="86" r="2.5" fill="#78967B" />
-      <rect x="582" y="42" width="88" height="21" rx="5" fill="#141716" stroke="#3A423E" stroke-width="1" />
+      <line x1="626" y1="78" x2="626" y2="63" stroke="#38BDF8" stroke-width="1" />
+      <circle class="apex-ring-1" cx="626" cy="86" r="7" fill="none" stroke="#38BDF8" stroke-width="1.15" />
+      <circle cx="626" cy="86" r="6.5" fill="#131B28" stroke="#38BDF8" stroke-width="1.4" />
+      <circle cx="626" cy="86" r="2.5" fill="#7DD3FC" />
+      <rect x="582" y="42" width="88" height="21" rx="5" fill="#0B1017" stroke="#2E3F5B" stroke-width="1" />
       <text x="626" y="55.5" text-anchor="middle"
             font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'Fira Code', Menlo, Consolas, monospace"
-            font-size="9" font-weight="600" letter-spacing="0.6" fill="#F5F3EF">
-        <tspan fill="#78967B">S1</tspan><tspan fill="#7A807B"> · </tspan>SPEC
+            font-size="9" font-weight="600" letter-spacing="0.6" fill="#F8FAFC">
+        <tspan fill="#38BDF8">S1</tspan><tspan fill="#64748B"> · </tspan>SPEC
       </text>
     </g>
 
     <!-- Apex Node 2: S2 · AGENT (800, 120) -->
     <g id="node-s2">
-      <line x1="800" y1="112" x2="800" y2="92" stroke="#8A7663" stroke-width="1" />
-      <circle class="apex-ring-2" cx="800" cy="120" r="7" fill="none" stroke="#C4A484" stroke-width="1.1" />
-      <circle cx="800" cy="120" r="6.5" fill="#1E2220" stroke="#C4A484" stroke-width="1.4" />
-      <circle cx="800" cy="120" r="2.5" fill="#C4A484" />
-      <rect x="752" y="71" width="96" height="21" rx="5" fill="#141716" stroke="#3A423E" stroke-width="1" />
+      <line x1="800" y1="112" x2="800" y2="92" stroke="#60A5FA" stroke-width="1" />
+      <circle class="apex-ring-2" cx="800" cy="120" r="7" fill="none" stroke="#60A5FA" stroke-width="1.15" />
+      <circle cx="800" cy="120" r="6.5" fill="#131B28" stroke="#60A5FA" stroke-width="1.4" />
+      <circle cx="800" cy="120" r="2.5" fill="#60A5FA" />
+      <rect x="752" y="71" width="96" height="21" rx="5" fill="#0B1017" stroke="#2E3F5B" stroke-width="1" />
       <text x="800" y="84.5" text-anchor="middle"
             font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'Fira Code', Menlo, Consolas, monospace"
-            font-size="9" font-weight="600" letter-spacing="0.6" fill="#F5F3EF">
-        <tspan fill="#C4A484">S2</tspan><tspan fill="#7A807B"> · </tspan>AGENT
+            font-size="9" font-weight="600" letter-spacing="0.6" fill="#F8FAFC">
+        <tspan fill="#60A5FA">S2</tspan><tspan fill="#64748B"> · </tspan>AGENT
       </text>
     </g>
 
     <!-- Apex Node 3: S3 · VERIFY (668, 206) -->
     <g id="node-s3">
-      <line x1="668" y1="214" x2="668" y2="225" stroke="#59695A" stroke-width="1" />
-      <circle class="apex-ring-3" cx="668" cy="206" r="7" fill="none" stroke="#78967B" stroke-width="1.1" />
-      <circle cx="668" cy="206" r="6.5" fill="#1E2220" stroke="#78967B" stroke-width="1.4" />
-      <circle cx="668" cy="206" r="2.5" fill="#78967B" />
-      <rect x="617" y="225" width="102" height="21" rx="5" fill="#141716" stroke="#3A423E" stroke-width="1" />
+      <line x1="668" y1="214" x2="668" y2="225" stroke="#38BDF8" stroke-width="1" />
+      <circle class="apex-ring-3" cx="668" cy="206" r="7" fill="none" stroke="#38BDF8" stroke-width="1.15" />
+      <circle cx="668" cy="206" r="6.5" fill="#131B28" stroke="#38BDF8" stroke-width="1.4" />
+      <circle cx="668" cy="206" r="2.5" fill="#7DD3FC" />
+      <rect x="617" y="225" width="102" height="21" rx="5" fill="#0B1017" stroke="#2E3F5B" stroke-width="1" />
       <text x="668" y="238.5" text-anchor="middle"
             font-family="'SFMono-Regular', ui-monospace, 'Cascadia Mono', 'Fira Code', Menlo, Consolas, monospace"
-            font-size="9" font-weight="600" letter-spacing="0.6" fill="#F5F3EF">
-        <tspan fill="#78967B">S3</tspan><tspan fill="#7A807B"> · </tspan>VERIFY
+            font-size="9" font-weight="600" letter-spacing="0.6" fill="#F8FAFC">
+        <tspan fill="#38BDF8">S3</tspan><tspan fill="#64748B"> · </tspan>VERIFY
       </text>
     </g>
   </g>
